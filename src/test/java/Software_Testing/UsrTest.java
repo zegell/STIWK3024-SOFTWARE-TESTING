@@ -19,8 +19,8 @@ public class UsrTest {
 
     //private String baseUrl = System.getenv("http://localhost:8000");
     private String baseUrl = "http://localhost:8000";
-    private String username = "admin";
-    private String password = "S1gn@lis";
+    private String username = "[USERNAME]";
+    private String password = "[YOURPASS]";
 
     @BeforeEach
     void setUp() {
@@ -360,8 +360,6 @@ public class UsrTest {
                 "Error message 'The password field must be at least 10 characters.' should be displayed"
         );
     }
-
-
 
     @AfterEach
     void tearDown() {
