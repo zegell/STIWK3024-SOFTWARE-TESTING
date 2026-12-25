@@ -11,7 +11,6 @@ import java.time.Duration;
 import static org.junit.jupiter.api.Assertions.*;
 
 @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
-@Disabled
 public class LcsTest {
 
     private WebDriver driver;
@@ -19,8 +18,8 @@ public class LcsTest {
 
     //private String baseUrl = System.getenv("http://localhost:8000");
     private String baseUrl = "http://localhost:8000";
-    private String username = "admin";
-    private String password = "S1gn@lis";
+    private String username = "USERNAME";
+    private String password = "PASSWORD";
 
     @BeforeEach
     void setUp() {
